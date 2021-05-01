@@ -1,14 +1,14 @@
-# DESCRIPCION DEL PROYECTO  
-# TECNOLOGIAS PARA LA INTEGRACION DE SOLUCIONES  
-# INTEGRANTES: 
-#  MIGUEL EMANUEL SANCHEZ RAMOS 
-# LUIS URIEL CONTRERAS ALARCON 
-# LUZ MARISOL FALFAN HERNANDEZ 
-# JOSE FRANCISCO LUNA GUILLEN 
-# LRSC: ROJANO CACERES JOSE RAFAEL   
-# FACULTAD DE ESTADISTICA E INFORMATICA 
-# TECNOLOGIAS COMPUTACIONALES 
-# 2° SECCION 
+DESCRIPCION DEL PROYECTO  
+TECNOLOGIAS PARA LA INTEGRACION DE SOLUCIONES  
+INTEGRANTES: 
+MIGUEL EMANUEL SANCHEZ RAMOS 
+LUIS URIEL CONTRERAS ALARCON 
+LUZ MARISOL FALFAN HERNANDEZ 
+JOSE FRANCISCO LUNA GUILLEN 
+LRSC: ROJANO CACERES JOSE RAFAEL   
+FACULTAD DE ESTADISTICA E INFORMATICA 
+TECNOLOGIAS COMPUTACIONALES 
+2° SECCION 
 
 
 #Uno de los mayores ingresos que se tienen en las empresas es por la fidelización o por la atención que le brindas a tu cliente, desafortunadamente esto a veces no es posible debido a que no se conoce al cliente actual, no conoces sus necesidades y no conoces las acciones que quiere utilizar al realizar alguna compra o venta, siendo que no se tiene una métrica para conocer las necesidades de tus clientes para así poder utilizar un sistema de forma correcta, siendo esto, la problemática que se quiere abarcar para este proyecto.
