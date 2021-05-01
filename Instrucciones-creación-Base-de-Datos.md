@@ -1,0 +1,19 @@
+![Base de datos PhpMyAdmin](https://i2.wp.com/unaaldia.hispasec.com/wp-content/uploads/2019/09/phpmyadmin.jpg?fit=728%2C380&ssl=1&w=640)
+
+## Para que nuestro proyecto pueda funcionar correctamente en cualquier parte es necesario utilizar el script de la base de datos. A continuación te mostrare una serie de pasos a realizar para crear nuestra base de datos localmente y no presentes problemas.
+
+
+1. Accedemos al repositorio https://github.com/LuzMarisol1/Equipo3_Ventas
+2. Clonamos, descargamos el zip o abrimos directamente en Github Desktop
+3. Abrimos Visual Studio code
+4. Y podemos visualizar un archivo con el siguiente nombre ## ventas_2021_ves.sql
+5. Abrimos xaamp y encendemos nuestro Apache y Mysql 
+6. Vamos a nuestro navegador y abrimos el url manualmente con http://localhost/phpmyadmin/ o desde xaamp en admin en el apartado MYSQL
+7. Ya estando dentro damos en crear una nueva Base de datos
+8. La nombramos con el mismo nombre ventas_2021_ves y damos en crear 
+9. En la siguiente pestaña nos aparecera varios recuadros damos en importar
+10. buscamos nuestro archivo ventas_2021_ves.sql
+11. Aceptamos y listo! 
+
+## Podemos ocupar nuestro proyecto.
+
